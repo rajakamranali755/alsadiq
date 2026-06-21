@@ -10,12 +10,6 @@ import { toast } from "sonner";
 import { Eye, EyeOff } from "lucide-react";
 
 export const Route = createFileRoute("/login")({
-  head: () => ({
-    meta: [
-      { title: "Login - Al Sadiq Donor Management" },
-      { name: "description", content: "Sign in to Al Sadiq Donor Management & Accounts Handling System." },
-    ],
-  }),
   component: LoginPage,
 });
 
